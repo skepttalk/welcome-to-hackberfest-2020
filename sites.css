@@ -1,0 +1,38 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f9ff;
+  margin: 0;
+  padding: 0;
+}
+
+h1 {
+  text-align: center;
+  background: #0b1016;
+  color: white;
+  padding: 20px;
+  margin: 0;
+}
+
+ol {
+  margin: 40px;
+  padding: 90px;
+  background: rgb(185, 194, 200);
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+ol li {
+  font-size: 30px;
+  margin: 25px 0;
+}
+
+ol li a {
+  text-decoration: none;
+  color: #0077ff;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+ol li a:hover {
+  color: #251103;
+}
